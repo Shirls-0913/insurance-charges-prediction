@@ -47,6 +47,4 @@ python main.py
 
 ## Future Improvements
 - Deploy as a web application  
-- Add more real-world features  
-- Optimize model performance further 
-Email: your-email@example.com  
+- Add more real-world features
