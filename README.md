@@ -34,10 +34,7 @@ Python, Pandas, NumPy, Scikit-learn, XGBoost, Matplotlib, Seaborn, Plotly, SHAP,
 The models achieve strong predictive performance, with ensemble methods like Random Forest and XGBoost providing better accuracy compared to linear models.
 
 ## Run
-git clone https://github.com/Shirls-0913/insurance-charges-prediction/blob/main/InsuranceCostPrediction(Project-3).ipynb
-cd insurance-cost-prediction  
-pip install -r requirements.txt  
-python main.py  
+git clone https://github.com/Shirls-0913/insurance-charges-prediction/blob/main/InsuranceCostPrediction(Project-3).ipynb 
 
 ## Output
 - Predicted insurance charges  
